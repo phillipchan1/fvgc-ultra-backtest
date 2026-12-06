@@ -2,77 +2,77 @@
 window.WEEK_AHEAD = {
   "schema_version": 1,
   "meta": {
-    "generated_at_pt": "2026-11-29 12:00 PM PT",
-    "week_start": "2026-11-30",
-    "week_end": "2026-12-04",
-    "gen_date": "2026-11-29"
+    "generated_at_pt": "2026-12-06 12:00 PM PT",
+    "week_start": "2026-12-07",
+    "week_end": "2026-12-11",
+    "gen_date": "2026-12-06"
   },
   "summary": {
-    "is_fomc_week": false,
-    "total_red_folder": 3,
+    "is_fomc_week": true,
+    "total_red_folder": 8,
     "has_quad_witching": false,
     "earliest_wake_pt": "5:30 am",
-    "earliest_wake_day": "Friday",
-    "recent_median_or45_pts": 377,
-    "recent_median_f90_pts": 477,
-    "recent_median_range_pts": 647,
-    "recent_mean_range_pts": 768,
+    "earliest_wake_day": "Thursday",
+    "recent_median_or45_pts": 364,
+    "recent_median_f90_pts": 438,
+    "recent_median_range_pts": 543,
+    "recent_mean_range_pts": 653,
     "recent_max_range_pts": 1528,
     "vol_spike_recent": true,
-    "vol_regime": "elevated",
+    "vol_regime": "normal",
     "calendar_ok": true
   },
   "market": {
-    "regime": "elevated",
-    "regime_note": "Elevated vol \u2014 dump-capture armed, wider stops, size up on A+",
-    "vol_pct": 0.78,
+    "regime": "normal",
+    "regime_note": "Normal range regime \u2014 standard matrix plays",
+    "vol_pct": 0.61,
     "anchors": {
-      "or45": 377,
-      "f90": 477,
-      "rest": 384,
-      "full": 647
+      "or45": 364,
+      "f90": 438,
+      "rest": 343,
+      "full": 543
     },
-    "median_range_pts": 647,
-    "ref_close": 26789.5,
-    "ref_date": "2026-11-27",
+    "median_range_pts": 543,
+    "ref_close": 26924.5,
+    "ref_date": "2026-12-04",
     "levels": [
       {
-        "name": "Prior-week high",
-        "price": 27137.0,
-        "dist": 347.5,
-        "dist_abs": 348
+        "name": "Prior-week low",
+        "price": 26818.8,
+        "dist": -105.8,
+        "dist_abs": 106
       },
       {
-        "name": "Prior-week low",
-        "price": 25027.5,
-        "dist": -1762.0,
-        "dist_abs": 1762
+        "name": "Prior-week high",
+        "price": 27792.8,
+        "dist": 868.2,
+        "dist_abs": 868
+      },
+      {
+        "name": "20-day high",
+        "price": 28697.0,
+        "dist": 1772.5,
+        "dist_abs": 1772
       },
       {
         "name": "20-day low",
         "price": 24976.5,
-        "dist": -1813.0,
-        "dist_abs": 1813
-      },
-      {
-        "name": "20-day high",
-        "price": 29562.0,
-        "dist": 2772.5,
-        "dist_abs": 2772
+        "dist": -1948.0,
+        "dist_abs": 1948
       },
       {
         "name": "All-time high",
         "price": 31616.5,
-        "dist": 4827.0,
-        "dist_abs": 4827
+        "dist": 4692.0,
+        "dist_abs": 4692
       }
     ],
     "ath_near": false,
-    "ath_dist": 4827.0
+    "ath_dist": 4692.0
   },
   "days": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "day_of_week": "Monday",
       "events": [],
       "n_red_folder": 0,
@@ -87,31 +87,27 @@ window.WEEK_AHEAD = {
         "event_tag": null,
         "method": "live median20 \u00d7 1.00",
         "or45": {
-          "point": 377,
-          "lo": 283,
-          "hi": 472
+          "point": 364,
+          "lo": 273,
+          "hi": 455
         },
         "f90": {
-          "point": 477,
-          "lo": 357,
-          "hi": 596
+          "point": 438,
+          "lo": 329,
+          "hi": 548
         },
         "rest": {
-          "point": 384,
-          "lo": 288,
-          "hi": 480
+          "point": 343,
+          "lo": 257,
+          "hi": 428
         },
         "full": {
-          "point": 647,
-          "lo": 485,
-          "hi": 809
+          "point": 543,
+          "lo": 407,
+          "hi": 679
         }
       },
       "play_notes": [
-        {
-          "tag": "PLAY",
-          "text": "Vol elevated \u2014 dump-capture armed, wider OR expected; favor momentum continuation over fades."
-        },
         {
           "tag": "NOTE",
           "text": "Monday \u2014 weekend gap + range-expansion tendency; respect the opening drive direction."
@@ -119,7 +115,7 @@ window.WEEK_AHEAD = {
       ]
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "day_of_week": "Tuesday",
       "events": [],
       "n_red_folder": 0,
@@ -134,127 +130,133 @@ window.WEEK_AHEAD = {
         "event_tag": null,
         "method": "live median20 \u00d7 1.00",
         "or45": {
-          "point": 377,
-          "lo": 283,
-          "hi": 472
+          "point": 364,
+          "lo": 273,
+          "hi": 455
         },
         "f90": {
-          "point": 477,
-          "lo": 357,
-          "hi": 596
+          "point": 438,
+          "lo": 329,
+          "hi": 548
         },
         "rest": {
-          "point": 384,
-          "lo": 288,
-          "hi": 480
+          "point": 343,
+          "lo": 257,
+          "hi": 428
         },
         "full": {
-          "point": 647,
-          "lo": 485,
-          "hi": 809
+          "point": 543,
+          "lo": 407,
+          "hi": 679
         }
       },
       "play_notes": [
         {
           "tag": "PLAY",
-          "text": "Vol elevated \u2014 dump-capture armed, wider OR expected; favor momentum continuation over fades."
+          "text": "Standard matrix \u2014 M1 short / OR-H/L / opening-FVG geometry on a clean open."
         }
       ]
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
       "day_of_week": "Wednesday",
-      "events": [],
-      "n_red_folder": 0,
+      "events": [
+        {
+          "date": "2026-12-09",
+          "event_type": "Other",
+          "event": "Federal Funds Rate",
+          "time_et": "14:00",
+          "impact": "High",
+          "time_pt": "11:00 am",
+          "time_et_fmt": "2:00 pm",
+          "pt_minutes": 660,
+          "pre_rth": false,
+          "in_window": false
+        },
+        {
+          "date": "2026-12-09",
+          "event_type": "FOMC Economic Projections",
+          "event": "FOMC Economic Projections",
+          "time_et": "14:00",
+          "impact": "High",
+          "time_pt": "11:00 am",
+          "time_et_fmt": "2:00 pm",
+          "pt_minutes": 660,
+          "pre_rth": false,
+          "in_window": false
+        },
+        {
+          "date": "2026-12-09",
+          "event_type": "FOMC Statement",
+          "event": "FOMC Statement",
+          "time_et": "14:00",
+          "impact": "High",
+          "time_pt": "11:00 am",
+          "time_et_fmt": "2:00 pm",
+          "pt_minutes": 660,
+          "pre_rth": false,
+          "in_window": false
+        },
+        {
+          "date": "2026-12-09",
+          "event_type": "FOMC Press Conference",
+          "event": "FOMC Press Conference",
+          "time_et": "14:30",
+          "impact": "High",
+          "time_pt": "11:30 am",
+          "time_et_fmt": "2:30 pm",
+          "pt_minutes": 690,
+          "pre_rth": false,
+          "in_window": false
+        }
+      ],
+      "n_red_folder": 4,
       "wake_up_pt": null,
       "in_window_event": false,
       "quad_witching": false,
-      "fomc_decision": false,
+      "fomc_decision": true,
       "hist_avg_rth_range": 338,
       "hist_avg_or45_range": 171,
       "range_estimate": {
-        "mult": 1.0,
-        "event_tag": null,
-        "method": "live median20 \u00d7 1.00",
+        "mult": 1.26,
+        "event_tag": "FOMC",
+        "method": "live median20 \u00d7 1.26 [FOMC]",
         "or45": {
-          "point": 377,
-          "lo": 283,
-          "hi": 472
+          "point": 457,
+          "lo": 343,
+          "hi": 572
         },
         "f90": {
-          "point": 477,
-          "lo": 357,
-          "hi": 596
+          "point": 551,
+          "lo": 413,
+          "hi": 689
         },
         "rest": {
-          "point": 384,
-          "lo": 288,
-          "hi": 480
+          "point": 431,
+          "lo": 323,
+          "hi": 539
         },
         "full": {
-          "point": 647,
-          "lo": 485,
-          "hi": 809
+          "point": 682,
+          "lo": 512,
+          "hi": 853
         }
       },
       "play_notes": [
         {
-          "tag": "PLAY",
-          "text": "Vol elevated \u2014 dump-capture armed, wider OR expected; favor momentum continuation over fades."
+          "tag": "AVOID",
+          "text": "FOMC decision 2pm ET \u2014 expect compression/chop through the morning; reduce size, the move comes after your window."
         }
       ]
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-10",
       "day_of_week": "Thursday",
-      "events": [],
-      "n_red_folder": 0,
-      "wake_up_pt": null,
-      "in_window_event": false,
-      "quad_witching": false,
-      "fomc_decision": false,
-      "hist_avg_rth_range": 366,
-      "hist_avg_or45_range": 212,
-      "range_estimate": {
-        "mult": 1.0,
-        "event_tag": null,
-        "method": "live median20 \u00d7 1.00",
-        "or45": {
-          "point": 377,
-          "lo": 283,
-          "hi": 472
-        },
-        "f90": {
-          "point": 477,
-          "lo": 357,
-          "hi": 596
-        },
-        "rest": {
-          "point": 384,
-          "lo": 288,
-          "hi": 480
-        },
-        "full": {
-          "point": 647,
-          "lo": 485,
-          "hi": 809
-        }
-      },
-      "play_notes": [
-        {
-          "tag": "PLAY",
-          "text": "Vol elevated \u2014 dump-capture armed, wider OR expected; favor momentum continuation over fades."
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "day_of_week": "Friday",
       "events": [
         {
-          "date": "2026-12-04",
-          "event_type": "Other",
-          "event": "Average Hourly Earnings m/m",
+          "date": "2026-12-10",
+          "event_type": "CPI",
+          "event": "Core CPI m/m",
           "time_et": "08:30",
           "impact": "High",
           "time_pt": "5:30 am",
@@ -264,9 +266,9 @@ window.WEEK_AHEAD = {
           "in_window": false
         },
         {
-          "date": "2026-12-04",
-          "event_type": "NFP",
-          "event": "Non-Farm Employment Change",
+          "date": "2026-12-10",
+          "event_type": "CPI",
+          "event": "Core CPI y/y",
           "time_et": "08:30",
           "impact": "High",
           "time_pt": "5:30 am",
@@ -276,9 +278,21 @@ window.WEEK_AHEAD = {
           "in_window": false
         },
         {
-          "date": "2026-12-04",
-          "event_type": "Other",
-          "event": "Unemployment Rate",
+          "date": "2026-12-10",
+          "event_type": "CPI",
+          "event": "CPI m/m",
+          "time_et": "08:30",
+          "impact": "High",
+          "time_pt": "5:30 am",
+          "time_et_fmt": "8:30 am",
+          "pt_minutes": 330,
+          "pre_rth": true,
+          "in_window": false
+        },
+        {
+          "date": "2026-12-10",
+          "event_type": "CPI",
+          "event": "CPI y/y",
           "time_et": "08:30",
           "impact": "High",
           "time_pt": "5:30 am",
@@ -288,46 +302,85 @@ window.WEEK_AHEAD = {
           "in_window": false
         }
       ],
-      "n_red_folder": 3,
+      "n_red_folder": 4,
       "wake_up_pt": "5:30 am",
       "in_window_event": false,
       "quad_witching": false,
       "fomc_decision": false,
-      "hist_avg_rth_range": 349,
-      "hist_avg_or45_range": 203,
+      "hist_avg_rth_range": 366,
+      "hist_avg_or45_range": 212,
       "range_estimate": {
-        "mult": 1.3,
-        "event_tag": "NFP",
-        "method": "live median20 \u00d7 1.30 [NFP]",
+        "mult": 1.26,
+        "event_tag": "CPI",
+        "method": "live median20 \u00d7 1.26 [CPI]",
         "or45": {
-          "point": 491,
-          "lo": 368,
-          "hi": 613
+          "point": 457,
+          "lo": 343,
+          "hi": 572
         },
         "f90": {
-          "point": 620,
-          "lo": 465,
-          "hi": 775
+          "point": 551,
+          "lo": 413,
+          "hi": 689
         },
         "rest": {
-          "point": 499,
-          "lo": 374,
-          "hi": 624
+          "point": 431,
+          "lo": 323,
+          "hi": 539
         },
         "full": {
-          "point": 842,
-          "lo": 631,
-          "hi": 1052
+          "point": 682,
+          "lo": 512,
+          "hi": 853
         }
       },
       "play_notes": [
         {
           "tag": "ARMED",
           "text": "Pre-RTH market-mover \u2014 dump-capture watch (WR scales with dump size) + opening-FVG short tier-2 more likely. Wait for the 9:30 reaction, don't pre-position."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "day_of_week": "Friday",
+      "events": [],
+      "n_red_folder": 0,
+      "wake_up_pt": null,
+      "in_window_event": false,
+      "quad_witching": false,
+      "fomc_decision": false,
+      "hist_avg_rth_range": 349,
+      "hist_avg_or45_range": 203,
+      "range_estimate": {
+        "mult": 1.0,
+        "event_tag": null,
+        "method": "live median20 \u00d7 1.00",
+        "or45": {
+          "point": 364,
+          "lo": 273,
+          "hi": 455
         },
+        "f90": {
+          "point": 438,
+          "lo": 329,
+          "hi": 548
+        },
+        "rest": {
+          "point": 343,
+          "lo": 257,
+          "hi": 428
+        },
+        "full": {
+          "point": 543,
+          "lo": 407,
+          "hi": 679
+        }
+      },
+      "play_notes": [
         {
           "tag": "PLAY",
-          "text": "Vol elevated \u2014 dump-capture armed, wider OR expected; favor momentum continuation over fades."
+          "text": "Standard matrix \u2014 M1 short / OR-H/L / opening-FVG geometry on a clean open."
         }
       ]
     }
