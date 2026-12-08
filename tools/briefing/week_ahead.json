@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "meta": {
-    "generated_at_pt": "2026-12-06 12:00 PM PT",
+    "generated_at_pt": "2026-12-08 02:50 PM PT",
     "week_start": "2026-12-07",
     "week_end": "2026-12-11",
-    "gen_date": "2026-12-06"
+    "gen_date": "2026-12-08"
   },
   "summary": {
     "is_fomc_week": true,
@@ -24,7 +24,7 @@
   "market": {
     "regime": "normal",
     "regime_note": "Normal range regime \u2014 standard matrix plays",
-    "vol_pct": 0.61,
+    "vol_pct": 0.6,
     "anchors": {
       "or45": 364,
       "f90": 438,
