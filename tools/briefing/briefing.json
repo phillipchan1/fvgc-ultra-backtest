@@ -3,18 +3,18 @@
   "meta": {
     "date": "2026-12-08",
     "day_of_week": "Tuesday",
-    "generated_at_et": "2026-12-08T08:10:15.986364-05:00",
-    "generated_at_pt": "2026-12-08T05:10:15.986364-08:00",
+    "generated_at_et": "2026-12-08T17:50:43.018759-05:00",
+    "generated_at_pt": "2026-12-08T14:50:43.018759-08:00",
     "mode": "live"
   },
   "freshness": [],
   "or_forecast": {
     "available": true,
-    "point_pts": 263.2,
-    "lo80_pts": 171.3,
-    "hi80_pts": 399.6,
+    "point_pts": 280.7,
+    "lo80_pts": 182.7,
+    "hi80_pts": 426.2,
     "baseline_pts": 117.6,
-    "quintile": "Q5 WIDE (82th pct)",
+    "quintile": "Q5 WIDE (85th pct)",
     "tier_label": "Q5 wide \u2014 best size-up regime, target multi-R runners",
     "tier_level": "wide_max",
     "feature_date": "2026-02-20",
@@ -60,10 +60,10 @@
         "delta_pts": -9.3
       },
       {
-        "factor": "gap_abs",
-        "value": 184.0,
-        "z": 0.92,
-        "delta_pts": -8.0
+        "factor": "gap_atr_ratio",
+        "value": 0.128,
+        "z": -0.73,
+        "delta_pts": -2.5
       },
       {
         "factor": "pdr_pctile_20d",
@@ -206,12 +206,19 @@
     "dow_note": "Tuesday is the weakest day in the sample (WR ~49.2%). Stay selective.",
     "unknown": false,
     "is_fomc_week": true,
-    "events": [],
+    "events": [
+      {
+        "event": "Treasury Sec Bessent Speaks",
+        "time_et": "09:30",
+        "impact": "Medium",
+        "currency": ""
+      }
+    ],
     "narrative": null
   },
   "pre_open": {
-    "current_price": 26674.75,
-    "current_price_ts": "08:00 ET",
+    "current_price": 26573.25,
+    "current_price_ts": "09:29 ET",
     "prior_rth": {
       "close": 26490.75,
       "open": 26599.0,
@@ -237,98 +244,24 @@
       "low": 26585.0
     },
     "gap": {
-      "pts": 184.0,
-      "pct": 0.6945820711002897,
+      "pts": 82.5,
+      "pct": 0.3114294612270321,
       "direction": "gap_up"
     },
     "data_notes": [],
     "vixy_regime": "elevated",
-    "vixy_value": 20.639999389648438,
+    "vixy_value": 19.770000457763672,
     "narrative": null
   },
   "levels": {
     "scope_pts": 100,
     "above": [
       {
-        "group": "prev_day",
-        "label": "Prev day high",
-        "price": 26679.0,
-        "distance_pts": 4.25,
-        "direction": "above",
-        "tier": "A",
-        "hit_rate_45m_pct": 40.6,
-        "wr_as_magnet_pct": 57.1,
-        "pf_as_magnet": 1.45,
-        "below_baseline": false
-      },
-      {
-        "group": "asia",
-        "label": "Asia high",
-        "price": 26724.0,
-        "distance_pts": 49.25,
-        "direction": "above",
-        "tier": "A",
-        "hit_rate_45m_pct": 59.2,
-        "wr_as_magnet_pct": 54.2,
-        "pf_as_magnet": 1.22,
-        "below_baseline": false
-      },
-      {
-        "group": "london",
-        "label": "London high",
-        "price": 26742.5,
-        "distance_pts": 67.75,
-        "direction": "above",
-        "tier": "C",
-        "hit_rate_45m_pct": 54.3,
-        "wr_as_magnet_pct": 47.4,
-        "pf_as_magnet": 0.95,
-        "below_baseline": true
-      },
-      {
-        "group": "overnight",
-        "label": "Overnight high",
-        "price": 26742.5,
-        "distance_pts": 67.75,
-        "direction": "above",
-        "tier": "C",
-        "hit_rate_45m_pct": 41.1,
-        "wr_as_magnet_pct": 48.7,
-        "pf_as_magnet": 0.86,
-        "below_baseline": true
-      },
-      {
-        "group": "htf_fvg_15m",
-        "label": "15m FVG (bearish)",
-        "price": 26756.75,
-        "distance_pts": 82.0,
-        "direction": "above",
-        "tier": "A",
-        "hit_rate_45m_pct": 26.2,
-        "wr_as_magnet_pct": 58.4,
-        "pf_as_magnet": 1.51,
-        "below_baseline": false
-      }
-    ],
-    "below": [
-      {
-        "group": "htf_fvg_15m",
-        "label": "15m FVG (bullish)",
-        "price": 26626.0,
-        "distance_pts": -48.75,
-        "direction": "below",
-        "tier": "A",
-        "hit_rate_45m_pct": 26.2,
-        "wr_as_magnet_pct": 58.4,
-        "pf_as_magnet": 1.51,
-        "below_baseline": false
-      },
-      {
         "group": "london",
         "label": "London low",
         "price": 26585.0,
-        "distance_pts": -89.75,
-        "direction": "below",
+        "distance_pts": 11.75,
+        "direction": "above",
         "tier": "C",
         "hit_rate_45m_pct": 54.3,
         "wr_as_magnet_pct": 47.4,
@@ -336,6 +269,7 @@
         "below_baseline": true
       }
     ],
+    "below": [],
     "narrative": null
   },
   "factors": {
@@ -1496,27 +1430,9 @@
     ],
     "best_targets": [
       {
-        "label": "15m FVG (bullish)",
-        "price": 26626.0,
-        "distance_pts": -48.75,
-        "direction": "below"
-      },
-      {
         "label": "London low",
         "price": 26585.0,
-        "distance_pts": -89.75,
-        "direction": "below"
-      },
-      {
-        "label": "Prev day high",
-        "price": 26679.0,
-        "distance_pts": 4.25,
-        "direction": "above"
-      },
-      {
-        "label": "Asia high",
-        "price": 26724.0,
-        "distance_pts": 49.25,
+        "distance_pts": 11.75,
         "direction": "above"
       }
     ],
