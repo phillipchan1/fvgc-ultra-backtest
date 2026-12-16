@@ -1,20 +1,20 @@
 {
   "schema_version": 1,
   "meta": {
-    "date": "2026-12-15",
-    "day_of_week": "Tuesday",
-    "generated_at_et": "2026-12-15T08:10:06.620555-05:00",
-    "generated_at_pt": "2026-12-15T05:10:06.620555-08:00",
+    "date": "2026-12-16",
+    "day_of_week": "Wednesday",
+    "generated_at_et": "2026-12-16T08:10:12.468356-05:00",
+    "generated_at_pt": "2026-12-16T05:10:12.468356-08:00",
     "mode": "live"
   },
   "freshness": [],
   "or_forecast": {
     "available": true,
-    "point_pts": 268.9,
-    "lo80_pts": 175.0,
-    "hi80_pts": 408.3,
+    "point_pts": 424.9,
+    "lo80_pts": 276.6,
+    "hi80_pts": 645.2,
     "baseline_pts": 117.6,
-    "quintile": "Q5 WIDE (82th pct)",
+    "quintile": "Q5 WIDE (98th pct)",
     "tier_label": "Q5 wide \u2014 best size-up regime, target multi-R runners",
     "tier_level": "wide_max",
     "feature_date": "2026-02-20",
@@ -37,37 +37,37 @@
     "drivers": [
       {
         "factor": "atr_20d",
-        "value": 640.475,
-        "z": 4.36,
-        "delta_pts": 137.1
+        "value": 643.55,
+        "z": 4.39,
+        "delta_pts": 138.6
       },
       {
         "factor": "overnight_range",
-        "value": 296.0,
-        "z": 1.17,
-        "delta_pts": 28.8
-      },
-      {
-        "factor": "atr_5d",
-        "value": 615.2,
-        "z": 3.13,
-        "delta_pts": -19.7
+        "value": 591.0,
+        "z": 3.99,
+        "delta_pts": 131.0
       },
       {
         "factor": "gap_abs",
-        "value": 266.0,
-        "z": 1.76,
-        "delta_pts": -14.8
+        "value": 371.5,
+        "z": 2.84,
+        "delta_pts": -23.0
+      },
+      {
+        "factor": "atr_5d",
+        "value": 655.9,
+        "z": 3.48,
+        "delta_pts": -21.6
       },
       {
         "factor": "prior_day_range",
-        "value": 533.75,
-        "z": 1.84,
-        "delta_pts": 10.3
+        "value": 543.0,
+        "z": 1.9,
+        "delta_pts": 10.7
       },
       {
         "factor": "prior_day_close_position",
-        "value": 0.003,
+        "value": 0.005,
         "z": -1.75,
         "delta_pts": 7.2
       }
@@ -202,19 +202,19 @@
     }
   },
   "calendar": {
-    "day_of_week": "Tuesday",
-    "dow_note": "Tuesday is the weakest day in the sample (WR ~49.2%). Stay selective.",
+    "day_of_week": "Wednesday",
+    "dow_note": "Wednesday is middling (WR ~50.9%). Longs have historically been the weaker side.",
     "unknown": false,
     "is_fomc_week": false,
     "events": [
       {
-        "event": "Core PPI m/m",
+        "event": "Core Retail Sales m/m",
         "time_et": "08:30",
         "impact": "High",
         "currency": ""
       },
       {
-        "event": "PPI m/m",
+        "event": "Retail Sales m/m",
         "time_et": "08:30",
         "impact": "High",
         "currency": ""
@@ -223,35 +223,35 @@
     "narrative": null
   },
   "pre_open": {
-    "current_price": 26504.5,
+    "current_price": 26375.0,
     "current_price_ts": "08:00 ET",
     "prior_rth": {
-      "close": 26238.5,
-      "open": 26364.25,
-      "high": 26770.5,
-      "low": 26236.75,
-      "close_position": 0.003278688524590164,
+      "close": 26003.5,
+      "open": 26463.75,
+      "high": 26544.0,
+      "low": 26001.0,
+      "close_position": 0.004604051565377533,
       "label": "prior_day_down"
     },
     "overnight": {
-      "high": 26543.0,
-      "low": 26247.0,
-      "range": 296.0,
+      "high": 26402.5,
+      "low": 25811.5,
+      "range": 591.0,
       "direction": "up",
       "tight": false,
       "wide": true
     },
     "asia": {
-      "high": 26474.0,
-      "low": 26247.0
+      "high": 26363.0,
+      "low": 25811.5
     },
     "london": {
-      "high": 26543.0,
-      "low": 26340.75
+      "high": 26402.5,
+      "low": 26209.75
     },
     "gap": {
-      "pts": 266.0,
-      "pct": 1.0137774644129809,
+      "pts": 371.5,
+      "pct": 1.428653835060665,
       "direction": "gap_up"
     },
     "data_notes": [],
@@ -265,8 +265,8 @@
       {
         "group": "london",
         "label": "London high",
-        "price": 26543.0,
-        "distance_pts": 38.5,
+        "price": 26402.5,
+        "distance_pts": 27.5,
         "direction": "above",
         "tier": "C",
         "hit_rate_45m_pct": 54.3,
@@ -277,8 +277,8 @@
       {
         "group": "overnight",
         "label": "Overnight high",
-        "price": 26543.0,
-        "distance_pts": 38.5,
+        "price": 26402.5,
+        "distance_pts": 27.5,
         "direction": "above",
         "tier": "C",
         "hit_rate_45m_pct": 41.1,
@@ -291,8 +291,8 @@
       {
         "group": "htf_fvg_1H",
         "label": "1H FVG (bullish)",
-        "price": 26499.25,
-        "distance_pts": -5.25,
+        "price": 26373.75,
+        "distance_pts": -1.25,
         "direction": "below",
         "tier": "A",
         "hit_rate_45m_pct": 22.5,
@@ -301,27 +301,27 @@
         "below_baseline": false
       },
       {
-        "group": "htf_fvg_15m",
-        "label": "15m FVG (bullish)",
-        "price": 26477.25,
-        "distance_pts": -27.25,
-        "direction": "below",
-        "tier": "A",
-        "hit_rate_45m_pct": 26.2,
-        "wr_as_magnet_pct": 58.4,
-        "pf_as_magnet": 1.51,
-        "below_baseline": false
-      },
-      {
         "group": "asia",
         "label": "Asia high",
-        "price": 26474.0,
-        "distance_pts": -30.5,
+        "price": 26363.0,
+        "distance_pts": -12.0,
         "direction": "below",
         "tier": "A",
         "hit_rate_45m_pct": 59.2,
         "wr_as_magnet_pct": 54.2,
         "pf_as_magnet": 1.22,
+        "below_baseline": false
+      },
+      {
+        "group": "htf_fvg_15m",
+        "label": "15m FVG (bullish)",
+        "price": 26345.25,
+        "distance_pts": -29.75,
+        "direction": "below",
+        "tier": "A",
+        "hit_rate_45m_pct": 26.2,
+        "wr_as_magnet_pct": 58.4,
+        "pf_as_magnet": 1.51,
         "below_baseline": false
       }
     ],
@@ -335,7 +335,7 @@
       "not_fomc_week",
       "overnight_up",
       "prior_day_down",
-      "tuesday",
+      "wednesday",
       "wide_overnight"
     ],
     "inactive": [
@@ -353,7 +353,7 @@
       "prior_day_up",
       "thursday",
       "tight_overnight",
-      "wednesday"
+      "tuesday"
     ],
     "unknown": [],
     "narrative": null
@@ -635,9 +635,15 @@
           "lift_pp": -5.5
         }
       ],
-      "preopen_count": 0,
+      "preopen_count": 1,
       "max_preopen": 6,
-      "preopen_active": [],
+      "preopen_active": [
+        {
+          "id": "dow_wednesday",
+          "desc": "Day is Wednesday",
+          "lift_pp": 6.3
+        }
+      ],
       "preopen_missed": [
         {
           "id": "no_pre_rth_news",
@@ -660,11 +666,6 @@
           "lift_pp": 6.3
         },
         {
-          "id": "dow_wednesday",
-          "desc": "Day is Wednesday",
-          "lift_pp": 6.3
-        },
-        {
           "id": "gap_large_down",
           "desc": "Gap < -100 pts",
           "lift_pp": 5.5
@@ -679,8 +680,8 @@
         }
       ],
       "projection": {
-        "min_count": 0,
-        "max_count": 1,
+        "min_count": 1,
+        "max_count": 2,
         "min_tier": {
           "action": "SKIP",
           "note": "no setup"
@@ -708,14 +709,14 @@
           "id": "is_opex_week",
           "desc": "Opex week (3rd Friday week)",
           "lift_pp": -25.2
-        }
-      ],
-      "inactive_vetoes": [
+        },
         {
           "id": "dow_wednesday",
           "desc": "Day is Wednesday",
           "lift_pp": -23.7
-        },
+        }
+      ],
+      "inactive_vetoes": [
         {
           "id": "regime_bear",
           "desc": "60d NQ return < -5% (bear macro)",
@@ -805,11 +806,6 @@
           "id": "is_opex_week",
           "desc": "Opex week (3rd Friday week)",
           "lift_pp": -12.5
-        },
-        {
-          "id": "dow_tuesday",
-          "desc": "Day is Tuesday",
-          "lift_pp": -10.1
         }
       ],
       "inactive_vetoes": [
@@ -817,6 +813,11 @@
           "id": "prior_day_mid",
           "desc": "Prior day close in middle 1/3 (no narrative)",
           "lift_pp": -15.4
+        },
+        {
+          "id": "dow_tuesday",
+          "desc": "Day is Tuesday",
+          "lift_pp": -10.1
         }
       ],
       "preopen_count": 2,
@@ -1417,26 +1418,26 @@
     "best_targets": [
       {
         "label": "1H FVG (bullish)",
-        "price": 26499.25,
-        "distance_pts": -5.25,
+        "price": 26373.75,
+        "distance_pts": -1.25,
         "direction": "below"
       },
       {
-        "label": "15m FVG (bullish)",
-        "price": 26477.25,
-        "distance_pts": -27.25,
+        "label": "Asia high",
+        "price": 26363.0,
+        "distance_pts": -12.0,
         "direction": "below"
       },
       {
         "label": "London high",
-        "price": 26543.0,
-        "distance_pts": 38.5,
+        "price": 26402.5,
+        "distance_pts": 27.5,
         "direction": "above"
       },
       {
         "label": "Overnight high",
-        "price": 26543.0,
-        "distance_pts": 38.5,
+        "price": 26402.5,
+        "distance_pts": 27.5,
         "direction": "above"
       }
     ],
