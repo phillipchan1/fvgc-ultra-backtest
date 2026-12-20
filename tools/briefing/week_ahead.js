@@ -2,21 +2,21 @@
 window.WEEK_AHEAD = {
   "schema_version": 1,
   "meta": {
-    "generated_at_pt": "2026-12-13 12:00 PM PT",
-    "week_start": "2026-12-14",
-    "week_end": "2026-12-18",
-    "gen_date": "2026-12-13"
+    "generated_at_pt": "2026-12-20 12:00 PM PT",
+    "week_start": "2026-12-21",
+    "week_end": "2026-12-25",
+    "gen_date": "2026-12-20"
   },
   "summary": {
     "is_fomc_week": false,
-    "total_red_folder": 4,
-    "has_quad_witching": true,
+    "total_red_folder": 2,
+    "has_quad_witching": false,
     "earliest_wake_pt": "5:30 am",
-    "earliest_wake_day": "Tuesday",
-    "recent_median_or45_pts": 330,
-    "recent_median_f90_pts": 393,
-    "recent_median_range_pts": 536,
-    "recent_mean_range_pts": 649,
+    "earliest_wake_day": "Wednesday",
+    "recent_median_or45_pts": 323,
+    "recent_median_f90_pts": 374,
+    "recent_median_range_pts": 551,
+    "recent_mean_range_pts": 621,
     "recent_max_range_pts": 1528,
     "vol_spike_recent": true,
     "vol_regime": "normal",
@@ -25,54 +25,48 @@ window.WEEK_AHEAD = {
   "market": {
     "regime": "normal",
     "regime_note": "Normal range regime \u2014 standard matrix plays",
-    "vol_pct": 0.55,
+    "vol_pct": 0.51,
     "anchors": {
-      "or45": 330,
-      "f90": 393,
-      "rest": 333,
-      "full": 536
+      "or45": 323,
+      "f90": 374,
+      "rest": 332,
+      "full": 551
     },
-    "median_range_pts": 536,
-    "ref_close": 26317.0,
-    "ref_date": "2026-12-11",
+    "median_range_pts": 551,
+    "ref_close": 28130.0,
+    "ref_date": "2026-12-18",
     "levels": [
       {
-        "name": "Prior-week low",
-        "price": 25961.0,
-        "dist": -356.0,
-        "dist_abs": 356
+        "name": "Prior-week high",
+        "price": 28136.2,
+        "dist": 6.2,
+        "dist_abs": 6
       },
       {
-        "name": "Prior-week high",
-        "price": 27030.8,
-        "dist": 713.8,
-        "dist_abs": 714
+        "name": "Prior-week low",
+        "price": 26001.0,
+        "dist": -2129.0,
+        "dist_abs": 2129
       },
       {
         "name": "20-day low",
         "price": 24976.5,
-        "dist": -1340.5,
-        "dist_abs": 1340
-      },
-      {
-        "name": "20-day high",
-        "price": 28399.0,
-        "dist": 2082.0,
-        "dist_abs": 2082
+        "dist": -3153.5,
+        "dist_abs": 3154
       },
       {
         "name": "All-time high",
         "price": 31616.5,
-        "dist": 5299.5,
-        "dist_abs": 5300
+        "dist": 3486.5,
+        "dist_abs": 3486
       }
     ],
     "ath_near": false,
-    "ath_dist": 5299.5
+    "ath_dist": 3486.5
   },
   "days": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "day_of_week": "Monday",
       "events": [],
       "n_red_folder": 0,
@@ -87,24 +81,24 @@ window.WEEK_AHEAD = {
         "event_tag": null,
         "method": "live median20 \u00d7 1.00",
         "or45": {
-          "point": 330,
-          "lo": 247,
-          "hi": 412
+          "point": 323,
+          "lo": 243,
+          "hi": 404
         },
         "f90": {
-          "point": 393,
-          "lo": 295,
-          "hi": 492
+          "point": 374,
+          "lo": 281,
+          "hi": 468
         },
         "rest": {
-          "point": 333,
-          "lo": 250,
+          "point": 332,
+          "lo": 249,
           "hi": 416
         },
         "full": {
-          "point": 536,
-          "lo": 402,
-          "hi": 670
+          "point": 551,
+          "lo": 414,
+          "hi": 689
         }
       },
       "play_notes": [
@@ -115,81 +109,56 @@ window.WEEK_AHEAD = {
       ]
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-22",
       "day_of_week": "Tuesday",
-      "events": [
-        {
-          "date": "2026-12-15",
-          "event_type": "PPI",
-          "event": "Core PPI m/m",
-          "time_et": "08:30",
-          "impact": "High",
-          "time_pt": "5:30 am",
-          "time_et_fmt": "8:30 am",
-          "pt_minutes": 330,
-          "pre_rth": true,
-          "in_window": false
-        },
-        {
-          "date": "2026-12-15",
-          "event_type": "PPI",
-          "event": "PPI m/m",
-          "time_et": "08:30",
-          "impact": "High",
-          "time_pt": "5:30 am",
-          "time_et_fmt": "8:30 am",
-          "pt_minutes": 330,
-          "pre_rth": true,
-          "in_window": false
-        }
-      ],
-      "n_red_folder": 2,
-      "wake_up_pt": "5:30 am",
+      "events": [],
+      "n_red_folder": 0,
+      "wake_up_pt": null,
       "in_window_event": false,
       "quad_witching": false,
       "fomc_decision": false,
       "hist_avg_rth_range": 338,
       "hist_avg_or45_range": 201,
       "range_estimate": {
-        "mult": 1.26,
-        "event_tag": "PPI",
-        "method": "live median20 \u00d7 1.26 [PPI]",
+        "mult": 1.0,
+        "event_tag": null,
+        "method": "live median20 \u00d7 1.00",
         "or45": {
-          "point": 414,
-          "lo": 311,
-          "hi": 518
+          "point": 323,
+          "lo": 243,
+          "hi": 404
         },
         "f90": {
-          "point": 494,
-          "lo": 371,
-          "hi": 618
+          "point": 374,
+          "lo": 281,
+          "hi": 468
         },
         "rest": {
-          "point": 419,
-          "lo": 314,
-          "hi": 523
+          "point": 332,
+          "lo": 249,
+          "hi": 416
         },
         "full": {
-          "point": 674,
-          "lo": 505,
-          "hi": 842
+          "point": 551,
+          "lo": 414,
+          "hi": 689
         }
       },
       "play_notes": [
         {
-          "tag": "ARMED",
-          "text": "Pre-RTH market-mover \u2014 dump-capture watch (WR scales with dump size) + opening-FVG short tier-2 more likely. Wait for the 9:30 reaction, don't pre-position."
+          "tag": "PLAY",
+          "text": "Standard matrix \u2014 M1 short / OR-H/L / opening-FVG geometry on a clean open."
         }
       ]
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-23",
       "day_of_week": "Wednesday",
       "events": [
         {
-          "date": "2026-12-16",
-          "event_type": "Retail Sales",
-          "event": "Core Retail Sales m/m",
+          "date": "2026-12-23",
+          "event_type": "Other",
+          "event": "Core PCE Price Index m/m",
           "time_et": "08:30",
           "impact": "High",
           "time_pt": "5:30 am",
@@ -199,9 +168,9 @@ window.WEEK_AHEAD = {
           "in_window": false
         },
         {
-          "date": "2026-12-16",
-          "event_type": "Retail Sales",
-          "event": "Retail Sales m/m",
+          "date": "2026-12-23",
+          "event_type": "Other",
+          "event": "Final GDP q/q",
           "time_et": "08:30",
           "impact": "High",
           "time_pt": "5:30 am",
@@ -223,35 +192,35 @@ window.WEEK_AHEAD = {
         "event_tag": "red_folder",
         "method": "live median20 \u00d7 1.26 [red_folder]",
         "or45": {
-          "point": 414,
-          "lo": 311,
-          "hi": 518
+          "point": 407,
+          "lo": 305,
+          "hi": 508
         },
         "f90": {
-          "point": 494,
-          "lo": 371,
-          "hi": 618
+          "point": 471,
+          "lo": 353,
+          "hi": 588
         },
         "rest": {
-          "point": 419,
+          "point": 418,
           "lo": 314,
           "hi": 523
         },
         "full": {
-          "point": 674,
-          "lo": 505,
-          "hi": 842
+          "point": 693,
+          "lo": 520,
+          "hi": 866
         }
       },
       "play_notes": [
         {
-          "tag": "NEWS",
-          "text": "Pre-RTH red folder \u2014 opening impulse likely; let the first FVG form before committing."
+          "tag": "ARMED",
+          "text": "Pre-RTH market-mover \u2014 dump-capture watch (WR scales with dump size) + opening-FVG short tier-2 more likely. Wait for the 9:30 reaction, don't pre-position."
         }
       ]
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-24",
       "day_of_week": "Thursday",
       "events": [],
       "n_red_folder": 0,
@@ -266,24 +235,24 @@ window.WEEK_AHEAD = {
         "event_tag": null,
         "method": "live median20 \u00d7 1.00",
         "or45": {
-          "point": 330,
-          "lo": 247,
-          "hi": 412
+          "point": 323,
+          "lo": 243,
+          "hi": 404
         },
         "f90": {
-          "point": 393,
-          "lo": 295,
-          "hi": 492
+          "point": 374,
+          "lo": 281,
+          "hi": 468
         },
         "rest": {
-          "point": 333,
-          "lo": 250,
+          "point": 332,
+          "lo": 249,
           "hi": 416
         },
         "full": {
-          "point": 536,
-          "lo": 402,
-          "hi": 670
+          "point": 551,
+          "lo": 414,
+          "hi": 689
         }
       },
       "play_notes": [
@@ -294,13 +263,13 @@ window.WEEK_AHEAD = {
       ]
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "day_of_week": "Friday",
       "events": [],
       "n_red_folder": 0,
       "wake_up_pt": null,
       "in_window_event": false,
-      "quad_witching": true,
+      "quad_witching": false,
       "fomc_decision": false,
       "hist_avg_rth_range": 349,
       "hist_avg_or45_range": 203,
@@ -309,30 +278,30 @@ window.WEEK_AHEAD = {
         "event_tag": null,
         "method": "live median20 \u00d7 1.00",
         "or45": {
-          "point": 330,
-          "lo": 247,
-          "hi": 412
+          "point": 323,
+          "lo": 243,
+          "hi": 404
         },
         "f90": {
-          "point": 393,
-          "lo": 295,
-          "hi": 492
+          "point": 374,
+          "lo": 281,
+          "hi": 468
         },
         "rest": {
-          "point": 333,
-          "lo": 250,
+          "point": 332,
+          "lo": 249,
           "hi": 416
         },
         "full": {
-          "point": 536,
-          "lo": 402,
-          "hi": 670
+          "point": 551,
+          "lo": 414,
+          "hi": 689
         }
       },
       "play_notes": [
         {
-          "tag": "CAUTION",
-          "text": "Quad witching \u2014 pinning to large strikes + elevated volume; mean-reversion over trend, fade extensions into round numbers."
+          "tag": "PLAY",
+          "text": "Standard matrix \u2014 M1 short / OR-H/L / opening-FVG geometry on a clean open."
         }
       ]
     }
